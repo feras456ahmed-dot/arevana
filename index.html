@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <title>مملكة ARIVANIA | المملكة الأسطورية</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Floating Button -->
+    <div class="floating-btn" id="floatingBtn">
+        <i class="fas fa-newspaper"></i>
+    </div>
+
+    <!-- Header / Navbar -->
+    <nav class="navbar">
+        <div class="logo">👑 ARIVANIA</div>
+        <ul class="nav-links">
+            <li><a href="index.html">الرئيسية</a></li>
+            <li><a href="#guilds">النقابات</a></li>
+            <li><a href="#regions">الأقاليم</a></li>
+            <li><a href="#top-ranks">الرتب العليا</a></li>
+            <li><a href="rankings.html">التصنيفات</a></li>
+            <li><a href="achievements.html">الإنجازات</a></li>
+            <li><a href="royal-ranks.html">الرتب الملكية</a></li>
+            <li><a href="#developer">المطور الأعلى</a></li>
+            <li><a href="laws.html">القوانين</a></li>
+        </ul>
+        <button class="theme-toggle" id="themeToggle">🌙</button>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-text">
+            <h1>مملكة اريفانيا</h1>
+            <p>Kingdom of Arivania</p>
+        </div>
+    </section>
+
+    <!-- Main Text Box -->
+    <div class="container">
+        <div class="glass-card main-text">
+            <p>🤍 اللهم انصر اخواننا في فلسطين وغزة 🧡🍁</p>
+            <h2>نخبة المملكة</h2>
+            <p>لنرفرف بجناحاً<br>كل ما طل أشرق</p>
+            <p>أينما تجد جناح الأمل فهنا، تكمن 𝐀𝐑𝐕𝐀𝐍𝐈𝐀 🪽</p>
+            <p>مملكة أريفانيا تأسست على يد الإمبراطور شادو بتاريخ 2025/9/8، وهي من أحدث الممالك ولكنها من أقوى الممالك...</p>
+            <p class="quote">"ليس المهم طول الطريق، بل قوة من يسير فيه"</p>
+        </div>
+    </div>
+
+    <!-- Top Ranks Slider -->
+    <div class="container" id="top-ranks">
+        <h2 class="section-title">👑 الرتب العليا</h2>
+        <div class="swiper rankSwiper">
+            <div class="swiper-wrapper">
+                <div class="swiper-slide">
+                    <div class="rank-card">
+                        <img src="https://cdn.myanimelist.net/images/characters/9/465563.jpg" alt="شادو">
+                        <h3>شادو — الإمبراطور</h3>
+                        <p>مؤسس جميع النقابات والمسؤول عن جميع الأشياء الخاصة بالمملكة...</p>
+                    </div>
+                </div>
+                <div class="swiper-slide">
+                    <div class="rank-card">
+                        <img src="https://cdn.myanimelist.net/images/characters/10/465564.jpg" alt="غوجو">
+                        <h3>غوجو — نائب الإمبراطور</h3>
+                        <p>المساعد الأول للمؤسس...</p>
+                    </div>
+                </div>
+                <div class="swiper-slide">
+                    <div class="rank-card">
+                        <img src="https://cdn.myanimelist.net/images/characters/4/465565.jpg" alt="هيلد">
+                        <h3>هيلد — لوردة الفروع</h3>
+                        <p>المسؤولة عن الفروع...</p>
+                    </div>
+                </div>
+                <div class="swiper-slide">
+                    <div class="rank-card">
+                        <img src="https://cdn.myanimelist.net/images/characters/7/465566.jpg" alt="روجر">
+                        <h3>روجر — لورد</h3>
+                        <p>المسؤول عن القوانين والتنظيم...</p>
+                    </div>
+                </div>
+            </div>
+            <div class="swiper-button-next"></div>
+            <div class="swiper-button-prev"></div>
+        </div>
+    </div>
+
+    <!-- Regions Section -->
+    <div class="container" id="regions">
+        <h2 class="section-title">🌍 الأقاليم</h2>
+        <div class="regions-grid">
+            <div class="region-card" onclick="openRegionModal('araiz')">
+                <img src="https://picsum.photos/id/104/200/150" alt="إقليم ارايز">
+                <h3>📍 إقليم ارايز 🪶</h3>
+                <button class="btn-gold">عرض</button>
+            </div>
+            <div class="region-card" onclick="openRegionModal('moon')">
+                <img src="https://picsum.photos/id/29/200/150" alt="إقليم القمر">
+                <h3>🌙 إقليم القمر</h3>
+                <button class="btn-gold">عرض</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Guilds Section -->
+    <div class="container" id="guilds">
+        <h2 class="section-title">⚔️ النقابات</h2>
+        <div class="guilds-grid" id="guildsGrid"></div>
+    </div>
+
+    <!-- Developer Section -->
+    <div class="container" id="developer">
+        <h2 class="section-title">⚜️ المطور الأعلى</h2>
+        <div class="glass-card developer-card">
+            <h3>👑 رين</h3>
+            <div class="dev-details">
+                <span>🔧 هندسة الأنظمة</span>
+                <span>📚 تدريب المشرفين</span>
+                <span>🌍 بناء العوالم</span>
+                <span>⚖️ مراقبة التوازن</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <h3>ARIVANIA 👑</h3>
+            <p>مملكة أنمي فاخرة، مبنية على النظام، القوة، والولاء.</p>
+            <div class="footer-links">
+                <a href="#guilds">أقسام المملكة</a>
+                <a href="#top-ranks">الرتب العليا</a>
+                <a href="achievements.html">الإنجازات</a>
+                <a href="#guilds">النقابات</a>
+            </div>
+            <div class="footer-badges">
+                <span>👑 أفضل مملكة تنظيمًا</span>
+                <span>🏆 نظام صارم</span>
+                <span>⚔️ مستوحاة من الأنمي</span>
+            </div>
+            <p>© 2026 جميع الحقوق محفوظة</p>
+        </div>
+    </footer>
+
+    <!-- Modal for Regions -->
+    <div id="regionModal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <div id="modalBody"></div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

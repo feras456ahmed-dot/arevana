@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <title>الإنجازات - ARIVANIA</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar"><div class="logo">👑 ARIVANIA</div><ul class="nav-links"><li><a href="index.html">الرئيسية</a></li></ul><button class="theme-toggle" id="themeToggle">🌙</button></nav>
+    <div class="container">
+        <h1 class="section-title">🏆 الإنجازات</h1>
+        <div class="achievements-grid">
+            <div class="achievement-card"><h2 id="counter1">0</h2><p>+ مشرف</p></div>
+            <div class="achievement-card"><h2 id="counter2">0</h2><p>نقابة</p></div>
+            <div class="achievement-card"><h2>سونارا</h2><p>أول نقابة</p></div>
+            <div class="achievement-card"><h2>أفضل تنظيم</h2><p>معترف به</p></div>
+        </div>
+    </div>
+    <footer class="footer"><p>© 2026</p></footer>
+    <script src="script.js"></script>
+    <script>
+        const animateNumber = (id, target) => {
+            let current = 0;
+            const interval = setInterval(() => {
+                if (current >= target) clearInterval(interval);
+                else { current++; document.getElementById(id).innerText = current; }
+            }, 20);
+        };
+        animateNumber('counter1', 500);
+        animateNumber('counter2', 35);
+    </script>
+    <style>.achievements-grid{display:flex;flex-wrap:wrap;gap:30px;justify-content:center}.achievement-card{width:220px;padding:30px;text-align:center;border-radius:30px}</style>
+</body>
+</html>

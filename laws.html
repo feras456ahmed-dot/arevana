@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>القوانين - مملكة ARIVANIA</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="logo">👑 ARIVANIA</div>
+        <ul class="nav-links">
+            <li><a href="index.html">الرئيسية</a></li>
+            <li><a href="laws.html">القوانين</a></li>
+        </ul>
+        <button class="theme-toggle" id="themeToggle">🌙</button>
+    </nav>
+
+    <div class="container">
+        <h1 class="section-title">⚖️ قوانين المملكة</h1>
+        <div class="laws-grid">
+            <div class="law-card"><i class="fas fa-exclamation-triangle"></i><h3>المخالفات</h3><p>السب، الشتم، التحرش، الإعلان بدون إذن.</p></div>
+            <div class="law-card"><i class="fas fa-clock"></i><h3>الطرد المؤقت</h3><p>لمدة 7 أيام للمخالفات المتكررة.</p></div>
+            <div class="law-card"><i class="fas fa-skull"></i><h3>الطرد المؤبد</h3><p>للخيانة أو الإساءة الكبرى.</p></div>
+            <div class="law-card"><i class="fas fa-bell"></i><h3>نظام الإنذارات</h3><p>3 إنذارات = طرد مؤقت، 5 إنذارات = طرد مؤبد.</p></div>
+        </div>
+    </div>
+
+    <footer class="footer"><p>© 2026 مملكة ARIVANIA</p></footer>
+    <script src="script.js"></script>
+    <style>.laws-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:30px;margin-top:40px}.law-card{padding:30px;text-align:center;border-radius:30px}</style>
+</body>
+</html>
